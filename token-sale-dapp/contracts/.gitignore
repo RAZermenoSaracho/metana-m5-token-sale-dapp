@@ -1,0 +1,31 @@
+# Foundry build artifacts
+cache/
+out/
+broadcast/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Node
+node_modules/
+
+# Frontend build
+dist/
+coverage/
+
+# Frontend env
+frontend/.env
+frontend/.env.local
